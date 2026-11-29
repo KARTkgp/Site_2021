@@ -1,13 +1,13 @@
 const CONTACT_DETAILS = [
   {
-      name: "Sanket Agarwal",
-      contact: "+91 98756 75383",
-      number: "+91-9875675383"
+      name: "Prajit Pradeep",
+      contact: "+91 70130 95274",
+      number: "+91-7013095274"
   },
   {
-      name: "Gokul R",
-      contact: "+91 70101 65881",
-      number: "+91-7010165881"
+      name: "Shubhayu Basak",
+      contact: "+91 70030 20982",
+      number: "+91-7003020982"
   }
 ]
 
