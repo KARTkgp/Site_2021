@@ -1,7 +1,7 @@
 export const TEAM_MANAGERS_DETAILS = [
   {
     name: "Prajit Pradeep",
-    img: "./images/team/managers/avatar.png",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://in.linkedin.com/in/prajit-pradeep-66257130a",
     mail: "prajitpradeep.teamkartkgp@gmail.com",
     designation1: "Team Leader",
@@ -10,7 +10,7 @@ export const TEAM_MANAGERS_DETAILS = [
   },
   {
     name: "Shubhayu Basak",
-    img: "./images/team/managers/avatar.png",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://www.linkedin.com/in/shubhayu-basak-935161322/" ,
     mail: "shubhayubasak.teamkartkgp@gmail.com",
     designation1: "Deputy Team Leader",
@@ -19,7 +19,7 @@ export const TEAM_MANAGERS_DETAILS = [
   },
   {
     name: "Mohamed Bin Hassan",
-    img: "./images/team/managers/avatar.png",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://www.linkedin.com/in/mohamed-bin-hassan/",
     mail: "mohamed.teamkartkgp@gmail.com",
     designation1: "Finance Head",
@@ -61,7 +61,7 @@ export const TEAM_HEADS_DETAILS = [
   },
   {
     name: "Sparsh Raj",
-    img: "./images/team/heads/avatar.png",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://in.linkedin.com/in/sparsh-raj-989753321",
     mail: "sparshraj.teamkartkgp@gmail.com",
     designation1: "Embedded Systems and Controls Head",
@@ -78,7 +78,7 @@ export const TEAM_HEADS_DETAILS = [
   
   {
      name: "Saketh Gowra",
-    img: "./images/team/heads/avatar.png",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://www.linkedin.com/in/saketh-gowra-17bab1312/",
     facebook: "--",
     mail: "sakethgowra.teamkartkgp@gmail.com",
@@ -96,7 +96,7 @@ export const TEAM_HEADS_DETAILS = [
   },
   {
     name: "Manish Waghmare",
-    img: "./images/team/heads/avatar.jpg",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://in.linkedin.com/in/manish-waghmare-12415b349",
     mail: "manishw.teamkartkgp@gmail.com",
     designation1: "Aerodynamics & Composites Head",
@@ -104,7 +104,7 @@ export const TEAM_HEADS_DETAILS = [
   },
   {
     name: "Munukutla Kalyan",
-    img: "./images/team/heads/avatar.jpg",
+    img: "./images/team/members/avatar.png",
     linkedin: "https://in.linkedin.com/in/munukutla-surya-vamsi-kalyan-367b10325",
     mail: "munukutlakalyan.teamkartkgp@gmail.com",
     designation1: "Aerodynamics & Composites Head",
@@ -179,4 +179,5 @@ export const TEAM_HEADS_DETAILS = [
   },
 ];
 
+export const TEAM_MEMBERS_DETAILS = [];
 
