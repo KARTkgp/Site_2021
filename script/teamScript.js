@@ -43,7 +43,7 @@ TECHNICAL_MANAGERS_DETAILS.map((manager)=>{
                   alt="avatar"
                   class="image"
                 />
-                <div class="team-contact fs-3 d-flex justify-content-center gap-3"> "
+                <div class="team-contact fs-3 d-flex justify-content-center gap-3"> 
                   <a
                     href="${manager.linkedin}"
                     
